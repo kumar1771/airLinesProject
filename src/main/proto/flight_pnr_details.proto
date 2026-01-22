@@ -1,0 +1,8 @@
+syntax="proto3";
+package flightPnr.details;
+option java_multiple_files = true;
+message FlightPnrEvent{
+string name = 1;
+string pno = 2;
+string pnr = 3;
+}
